@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Foodie — Demo</title>
+
+  <!-- Google fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">Foodie</div>
+      <button id="menuBtn" class="hamburger" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Search -->
+    <section class="hero">
+      <div class="hero-card">
+        <h1>Find delicious food near you</h1>
+        <div class="search-row">
+          <input id="searchInput" placeholder="Search cuisines, restaurants..." />
+          <button id="searchBtn">Search</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Browse by category -->
+    <section class="container">
+      <h2 class="section-title">Browse by Category</h2>
+      <div id="categories" class="cards-grid categories-grid"></div>
+    </section>
+
+    <!-- Featured restaurants -->
+    <section class="container">
+      <h2 class="section-title">Featured Restaurants</h2>
+      <div id="restaurants" class="cards-col"></div>
+    </section>
+
+    <!-- Promo offers -->
+    <section class="promo container">
+      <h2 class="section-title">Promo Offers</h2>
+      <div class="cards-grid promo-grid" id="promos"></div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="container">
+      <h2 class="section-title">What Our Customers Say</h2>
+      <div id="testimonials" class="cards-col"></div>
+    </section>
+
+    <!-- App CTA -->
+    <section class="app-cta container">
+      <h2>Get the Foodie App</h2>
+      <p>Order food on the go! Download our app for the best experience and exclusive deals.</p>
+      <div class="store-icons">
+        <div class="store">◷ Google Play</div>
+        <div class="store"> App Store</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner container">
+      <div>
+        <h3>Cities Served</h3>
+        <ul class="list-plain">
+          <li>New York</li>
+          <li>Los Angeles</li>
+          <li>Chicago</li>
+          <li>Houston</li>
+          <li>Miami</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Email: support@foodie.com</p>
+        <p>Phone: +1 234 567 890</p>
+      </div>
+      <div>
+        <h3>Follow Us</h3>
+        <p class="socials">🌐 🐦 📸</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
